@@ -5,14 +5,14 @@
             {
                 "name": "Reactor 1",
                 "status": "Nominal full load",
-                "output_MW": 608,
+                "output_MW": 611,
                 "shutdown_category": "None",
                 "expected_return_to_service_date": "None"
             },
             {
                 "name": "Reactor 2",
                 "status": "Nominal full load",
-                "output_MW": 553,
+                "output_MW": 559,
                 "shutdown_category": "None",
                 "expected_return_to_service_date": "None"
             }
@@ -24,7 +24,7 @@
             {
                 "name": "Reactor 1",
                 "status": "Nominal full load",
-                "output_MW": 603,
+                "output_MW": 602,
                 "shutdown_category": "None",
                 "expected_return_to_service_date": "None"
             }
@@ -36,7 +36,7 @@
             {
                 "name": "Reactor 7",
                 "status": "At reduced load on standby boiler feed pumps",
-                "output_MW": 524,
+                "output_MW": 528,
                 "shutdown_category": "None",
                 "expected_return_to_service_date": "None"
             },
@@ -64,7 +64,7 @@
                 "status": "Shutdown to address boiler tube leak",
                 "output_MW": -13,
                 "shutdown_category": "Non planned",
-                "expected_return_to_service_date": "January 1 2027"
+                "expected_return_to_service_date": "January 18 2027"
             }
         ]
     },
@@ -74,14 +74,14 @@
             {
                 "name": "Reactor 1",
                 "status": "Unplanned trip",
-                "output_MW": -39,
+                "output_MW": -38,
                 "shutdown_category": "Non planned",
                 "expected_return_to_service_date": "December 4 2026"
             },
             {
                 "name": "Reactor 2",
                 "status": "Nominal full load",
-                "output_MW": 571,
+                "output_MW": 578,
                 "shutdown_category": "None",
                 "expected_return_to_service_date": "None"
             }
