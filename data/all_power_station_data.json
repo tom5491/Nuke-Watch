@@ -5,16 +5,16 @@
             {
                 "name": "Reactor 1",
                 "status": "Nominal full load",
-                "output_MW": 613,
+                "output_MW": 603,
                 "shutdown_category": "None",
                 "expected_return_to_service_date": "None"
             },
             {
                 "name": "Reactor 2",
                 "status": "Offline for refuelling outage",
-                "output_MW": -20,
+                "output_MW": -37,
                 "shutdown_category": "Planned",
-                "expected_return_to_service_date": "Dec 24 2026"
+                "expected_return_to_service_date": "December 21 2026"
             }
         ]
     },
@@ -24,7 +24,7 @@
             {
                 "name": "Reactor 1",
                 "status": "Nominal full load",
-                "output_MW": 601,
+                "output_MW": 602,
                 "shutdown_category": "None",
                 "expected_return_to_service_date": "None"
             }
@@ -36,16 +36,16 @@
             {
                 "name": "Reactor 7",
                 "status": "At reduced load on standby boiler feed pumps",
-                "output_MW": 519,
+                "output_MW": 518,
                 "shutdown_category": "None",
                 "expected_return_to_service_date": "None"
             },
             {
                 "name": "Reactor 8",
                 "status": "Statutory outage",
-                "output_MW": -46,
+                "output_MW": -26,
                 "shutdown_category": "Planned",
-                "expected_return_to_service_date": "December 18 2026"
+                "expected_return_to_service_date": "December 20 2026"
             }
         ]
     },
@@ -55,14 +55,14 @@
             {
                 "name": "Reactor 1",
                 "status": "Nominal full load",
-                "output_MW": 501,
+                "output_MW": 503,
                 "shutdown_category": "None",
                 "expected_return_to_service_date": "None"
             },
             {
                 "name": "Reactor 2",
                 "status": "Shutdown to address boiler tube leak",
-                "output_MW": -9,
+                "output_MW": -10,
                 "shutdown_category": "Non planned",
                 "expected_return_to_service_date": "January 18 2027"
             }
@@ -74,7 +74,7 @@
             {
                 "name": "Reactor 1",
                 "status": "Nominal full load",
-                "output_MW": 584,
+                "output_MW": 583,
                 "shutdown_category": "None",
                 "expected_return_to_service_date": "None"
             },
